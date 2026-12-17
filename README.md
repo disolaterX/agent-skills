@@ -4,11 +4,12 @@ The [Claude Code](https://code.claude.com/docs/en/skills) / agent skills I use d
 
 ## Skills
 
-Copied from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) (MIT). `file-pr` and `leaving-pr-comments` are edited to drop all model/harness attribution, and `council` uses Gemini Neon via Cursor instead of Gemini Pro; the rest match upstream.
+Copied from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) (MIT). `file-pr` and `leaving-pr-comments` are edited to drop all model/harness attribution, `council` uses Gemini Neon via Cursor instead of Gemini Pro, and `catch-up` has its em dashes removed; the rest match upstream.
 
 | Skill | What it does |
 |---|---|
 | [`babysit-pr`](./babysit-pr) | Monitors a PR through review and CI. |
+| [`catch-up`](./catch-up) | On "catch up": checks if an old thread's work is still needed, then either closes and settles it or rebases it and gives a short plain summary. |
 | [`council`](./council) | On "council": three delegates from different providers review the work and score it. |
 | [`file-pr`](./file-pr) | Files a concise PR: checks for an existing one, verifies the diff, follows title conventions, leads with the problem. No attribution line. |
 | [`full-send`](./full-send) | On "full send": autonomous end-to-end work through to a merged PR. Kept because `full-stop` reads it. |
@@ -23,7 +24,7 @@ Copied from [t3dotgg/tstack](https://github.com/t3dotgg/tstack) (MIT). `file-pr`
 ### Via [skills.sh](https://skills.sh) CLI
 
 ```bash
-npx skills add disolaterX/agent-skills --skill babysit-pr --skill council --skill file-pr --skill full-send --skill full-stop --skill leaving-pr-comments --skill modernize --skill sol-loop --skill takeover
+npx skills add disolaterX/agent-skills --skill babysit-pr --skill catch-up --skill council --skill file-pr --skill full-send --skill full-stop --skill leaving-pr-comments --skill modernize --skill sol-loop --skill takeover
 ```
 
 ### Linked from a clone
